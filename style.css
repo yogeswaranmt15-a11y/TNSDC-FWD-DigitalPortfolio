@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fbe9d7; /* Light orange-pink background */
+}
+
+header {
+    background-color: #ff8c69; /* Orange-pink color */
+    padding: 1em;
+    text-align: center;
+    position: relative;
+}
+
+.menu-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: #ff8c69; /* Orange-pink color */
+    padding: 1em;
+}
+
+.menu-bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-bar li {
+    margin-bottom: 1em;
+}
+
+.menu-bar a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.profile-picture {
+    text-align: center;
+    margin-top: 2em;
+    margin-left: 200px;
+}
+
+.circle {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+main {
+    margin-left: 200px;
+    padding: 2em;
+}
+
+section {
+    background-color: #fff;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+form {
+    margin-top: 1em;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    background-color: #ff8c69; /* Orange-pink color */
+    color: #fff;
+  padding
